@@ -3,9 +3,6 @@ This is a simple  front-end coloing of microsoft webiste.
 Building these to improve my front-end skils n practice.
 ---
 
-🚀 Live Demo
-👉 https://alokranjan108.github.io/Microsoft-webiste/
-
 ## ⚠️ Limitations
 
 * ❌ Not responsive (may break on mobile/tablet)
