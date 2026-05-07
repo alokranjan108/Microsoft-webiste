@@ -1,0 +1,304 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.nav-bar {
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+  height: 8%;
+
+  align-items: center;
+}
+.logo {
+  width: 16%;
+  object-fit: cover;
+  justify-content: space-around;
+}
+.left-side {
+  display: flex;
+  gap: 25px;
+}
+.right-side {
+  display: flex;
+  gap: 25px;
+}
+.nav-para {
+  transition: text-decoration 0.34ms;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+}
+.nav-para:hover {
+  text-decoration: underline;
+  cursor: pointer;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.img {
+  width: 100%;
+  position: relative;
+}
+.button {
+  position: absolute;
+  left: 10%;
+  bottom: 60%;
+  padding: 10px 15px 10px 15px;
+  background-color: rgb(0, 103, 184);
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.button:hover {
+  background-color: rgb(0, 93, 165);
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.3);
+}
+.para {
+  position: absolute;
+  left: 10%;
+  bottom: 78%;
+  font-size: 42px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+#new {
+  bottom: 70%;
+  font-size: 16.9px;
+}
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 2%;
+  margin-bottom: 4%;
+}
+.ri-pause-circle-line {
+  font-size: 30px;
+  transition: all 0.35ms;
+}
+.ri-pause-circle-line:hover {
+  background-color: black;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.ri-arrow-left-s-line {
+  font-size: 30px;
+  transition: all 0.35ms;
+}
+.ri-arrow-left-s-line:hover {
+  font-size: 35px;
+}
+.ri-arrow-right-s-line {
+  font-size: 30px;
+  transition: all 0.35ms;
+}
+.ri-arrow-right-s-line:hover {
+  font-size: 35px;
+}
+.icons-1 {
+  margin-top: 2%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9%;
+  text-align: center;
+}
+.ri-microsoft-fill {
+  font-size: 40px;
+  cursor: pointer;
+}
+.ri-xbox-fill {
+  font-size: 40px;
+  cursor: pointer;
+}
+.txt-icon {
+  color: rgb(0, 103, 184);
+  margin-top: 7px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.flex-container {
+  margin-top: 8%;
+  display: flex;
+  height: 65%;
+  gap: 16px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+.flex-item {
+  box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.15);
+}
+.flex-img {
+  width: 100%;
+  height: 42%;
+  object-fit: cover;
+}
+.button-flex {
+  left: 10%;
+  bottom: 60%;
+  padding: 10px 15px 10px 15px;
+  background-color: rgb(0, 103, 184);
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 2px;
+  margin-left: 20px;
+}
+.button-flex:hover {
+  background-color: rgb(0, 93, 165);
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.3);
+}
+.flex-heading {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  padding: 20px;
+  margin-bottom: 0px;
+}
+.flex-para {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  padding: 20px;
+  font-size: 18px;
+}
+#button-flex-1 {
+  margin-top: 60px;
+}
+#button-flex-2 {
+  margin-top: 82px;
+}
+.mid-section {
+  width: 100%;
+  margin-top: 6%;
+  position: relative;
+}
+#img-midSection {
+  object-fit: cover;
+  width: 95%;
+  margin-left: 2.64%;
+  position: relative;
+}
+#midSection-h2 {
+  position: absolute;
+  left: 10%;
+  top: 25%;
+  font-size: 42px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: white;
+}
+#midSection-button {
+  position: absolute;
+  padding: 10px 15px 10px 15px;
+  background-color: rgb(0, 103, 184);
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 2px;
+  left: 10%;
+  bottom: 25%;
+}
+#midSection-button:hover {
+  background-color: rgb(0, 93, 165);
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.3);
+}
+#midSection-para {
+  position: absolute;
+  left: 10%;
+  font-size: 19px;
+  color: white;
+  top: 48%;
+}
+#button-new {
+  background-color: #ffb900;
+  padding: 4px 12px 4px 12px;
+  margin-left: 5.5%;
+  font-size: 16px;
+  margin-top: 8px;
+  border: none;
+}
+#flex-container2 {
+  height: 80%;
+  margin-top: 1%;
+  margin-bottom: 7%;
+}
+#heading-1 {
+  font-size: 42px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  padding-left: 40px;
+}
+#flex-para2 {
+  margin-top: -5%;
+}
+#button-flex2 {
+  margin-top: 27.5%;
+}
+#button-flex3 {
+  margin-top: 45.5%;
+}
+.end {
+  position: relative;
+}
+.end-heading {
+  font-size: 40px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  top: 30%;
+  position: absolute;
+  left: 60%;
+  color: white;
+}
+.end-para {
+  font-size: 19px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  top: 50%;
+  position: absolute;
+  left: 60%;
+  color: white;
+}
+.end-button {
+  position: absolute;
+  left: 60%;
+  top: 70%;
+  background-color: rgb(0, 103, 184);
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 2px;
+  padding: 10px 15px 10px 15px;
+}
+.end-button:hover {
+  background-color: rgb(0, 93, 165);
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.3);
+}
+.flex-box-end {
+  display: flex;
+}
+.last-para {
+  font-size: 25px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin-top: 2%;
+  margin-left: 2.9%;
+}
+.ri-facebook-fill {
+  font-size: 25px;
+  margin-top: 2%;
+  margin-left: 1%;
+}
+.ri-twitter-x-line {
+  font-size: 25px;
+  margin-top: 2%;
+  margin-left: 1%;
+}
+.ri-youtube-fill {
+  font-size: 25px;
+  margin-top: 2%;
+  margin-left: 1%;
+}
